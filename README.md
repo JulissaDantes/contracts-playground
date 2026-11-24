@@ -56,3 +56,15 @@ These results were taken with the compiler optimizer being on. The Azuki impleme
 - [ ] Decentralized relayer, check filecoin/IPC relayer
 - [ ] An app to scan QR codes simulate their transaction before signing anything(like a mint buttom) and check that it wont drain the funds in the wallet is performing the transaction to.
 - [ ] A protocol that interfaces between web2 pages and a crypto wallet allowing user to pay with their crypto while the web page gets its money in fiat, the protocol is in a sense an exchange and charges for each transaction
+- [ ] Instead of simply completing another course, I would build a small, security-focused lending protocol from scratch.
+
+Suggested project: Minimal Lending Protocol — Formally Verified
+
+The repository could demonstrate deposit and withdrawal mechanics, borrowing and repayment, interest accrual, liquidations, oracle integration, rounding protection, invariant testing and formal verification of selected accounting properties.
+
+Include a README explaining your architecture, design decisions, threat model and trade-offs.
+
+It doesn't need to be a revolutionary protocol or deployed with real funds. The purpose is to demonstrate how you think as an engineer.
+
+This would also give you a very strong answer to the types of technical application questions Aave is asking you right now.
+- [ ] A wallet like metamask with the local encrypted vault + use of password + use of authenticator app, meaning for every time we want to decrypt the local vault, we need those 2 things
