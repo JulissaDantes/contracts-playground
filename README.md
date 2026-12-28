@@ -58,6 +58,8 @@ These results were taken with the compiler optimizer being on. The Azuki impleme
 - [ ] A protocol that interfaces between web2 pages and a crypto wallet allowing user to pay with their crypto while the web page gets its money in fiat, the protocol is in a sense an exchange and charges for each transaction
 - [ ] Instead of simply completing another course, I should build a small, security-focused lending protocol from scratch.
 - [ ] An agent to do a CCIP pool migration
+- [ ] Create an aI skill with all my smart contracts notes on audits
+- [ ] Learn formal verification
 
 Suggested project: Minimal Lending Protocol — Formally Verified
 
